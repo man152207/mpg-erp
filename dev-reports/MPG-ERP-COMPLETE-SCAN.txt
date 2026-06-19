@@ -1,0 +1,1108 @@
+﻿MPG ERP COMPLETE READ-ONLY SCAN
+================================
+
+Root Folder   : E:\ERP\mpg erp
+Scan Date     : 2026-06-18 15:03:42
+Total Folders : 96
+Total Files   : 786
+Total Size    : 6.45 MB
+
+COMPLETE FILE AND FOLDER TREE
+=============================
+E:\ERP\mpg erp
+[FILE] .env
+[FILE] .gitignore
+[DIR] .lova
+    [DIR] memories
+        [DIR] features
+            [FILE] lead-reassignment-lock-until-status-change.md
+            [FILE] unified-lead-assignment-counting-transferred-at.md
+[DIR] .lovable
+    [FILE] plan.md
+[FILE] bun.lock
+[FILE] bun.lockb
+[FILE] components.json
+[FILE] eslint.config.js
+[FILE] index.html
+[FILE] MPG-ERP-COMPLETE-SCAN.txt
+[FILE] mpg-full-audit.ps1
+[FILE] package.json
+[FILE] package-lock.json
+[FILE] postcss.config.js
+[DIR] public
+    [FILE] apple-touch-icon.png
+    [FILE] favicon.ico
+    [FILE] notification-sw.js
+    [FILE] placeholder.svg
+    [FILE] pwa-192x192.png
+    [FILE] pwa-512x512.png
+    [FILE] robots.txt
+[FILE] README.md
+[DIR] src
+    [FILE] App.css
+    [FILE] App.tsx
+    [DIR] components
+        [DIR] accounting
+            [FILE] AddPartyDialog.tsx
+            [FILE] AddPartyTransactionDialog.tsx
+            [FILE] CreateReceivablePayableDialog.tsx
+            [FILE] EditTransactionDialog.tsx
+            [FILE] ImportTransactionsDialog.tsx
+            [FILE] InlineTypeSelector.tsx
+            [FILE] NewAdjustmentMinusDialog.tsx
+            [FILE] NewAdjustmentPlusDialog.tsx
+            [FILE] NewDepositDialog.tsx
+            [FILE] NewExpenseDialog.tsx
+            [FILE] NewPaymentInDialog.tsx
+            [FILE] NewPaymentOutDialog.tsx
+            [FILE] NewSalesInDialog.tsx
+            [FILE] NewSalesOutDialog.tsx
+            [FILE] NewTransferDialog.tsx
+            [FILE] SearchableCategorySelect.tsx
+            [FILE] SearchablePartySelect.tsx
+            [FILE] TransactionTypeBadge.tsx
+            [FILE] TransactionTypeSelector.tsx
+        [DIR] admin
+            [FILE] AdminAddLeadDialog.tsx
+            [FILE] AdminTransferLeadsModal.tsx
+            [FILE] EmailVerificationDialog.tsx
+            [FILE] LeadSourcesManagement.tsx
+            [FILE] OrderCopyFormatEditor.tsx
+            [FILE] TodayTransferProgress.tsx
+            [FILE] UserStoreAccessModal.tsx
+        [DIR] ai
+            [FILE] AILeadIntelligenceCard.tsx
+            [FILE] AIOrderRiskCard.tsx
+        [DIR] audit
+            [FILE] AuditCompanyInfo.tsx
+            [FILE] AuditCompanyInfoEditable.tsx
+            [FILE] AuditDataFlowDiagram.tsx
+            [FILE] AuditExpenseChart.tsx
+            [FILE] AuditExpenseChartNepali.tsx
+            [FILE] AuditExportButtons.tsx
+            [FILE] AuditFinancialSummary.tsx
+            [FILE] AuditInventorySummary.tsx
+            [FILE] AuditManualEntryForm.tsx
+            [FILE] AuditManualEntryFormNepali.tsx
+            [FILE] AuditNepaliDateFilter.tsx
+            [FILE] AuditNotesSection.tsx
+            [FILE] AuditPayrollSummary.tsx
+            [FILE] AuditPurchaseSummary.tsx
+            [FILE] AuditReportsSection.tsx
+            [FILE] AuditSalesChart.tsx
+            [FILE] AuditSalesChartNepali.tsx
+        [FILE] BranchSelect.tsx
+        [DIR] calling
+            [FILE] AdvancedSearchBar.tsx
+            [FILE] EditLeadSheet.tsx
+            [FILE] FollowupHistorySection.tsx
+            [FILE] InsideValleyStatsModal.tsx
+        [DIR] chat
+            [FILE] TeamChatButton.tsx
+            [FILE] TeamChatDialog.tsx
+        [DIR] customers
+            [FILE] CustomerActivityTimeline.tsx
+            [FILE] CustomerCommunicationTools.tsx
+            [FILE] CustomerInsightCard.tsx
+            [FILE] CustomerNotesSection.tsx
+        [DIR] dashboard
+            [FILE] DashboardDateFilter.tsx
+            [FILE] GaaubesiStatsCard.tsx
+            [FILE] ProductTargetProgress.tsx
+            [FILE] QuickActionsCard.tsx
+            [FILE] StaffLeaderboard.tsx
+            [FILE] StatCard.tsx
+            [FILE] TodayQuickStats.tsx
+        [FILE] DateModeToggle.tsx
+        [DIR] documents
+            [FILE] DocumentUploadCard.tsx
+        [FILE] DynamicBranding.tsx
+        [DIR] filters
+            [FILE] ActiveStoreBadge.tsx
+            [FILE] AddLeadDropdown.tsx
+            [FILE] ExportDropdown.tsx
+            [FILE] LeadFiltersCard.tsx
+            [FILE] OrderFiltersCard.tsx
+        [DIR] followup
+            [FILE] FollowupOrdersTable.tsx
+            [FILE] RedirectReport.tsx
+        [FILE] FormattedDate.tsx
+        [DIR] hrm
+            [FILE] BirthdayBanner.tsx
+            [FILE] BulkPerformanceReportButton.tsx
+            [FILE] EmployeeAssignedAssetsCard.tsx
+            [FILE] EmployeeBankAccountsCard.tsx
+            [FILE] EmployeeDocumentsTab.tsx
+            [FILE] EmployeeLeaveQuotaCard.tsx
+            [FILE] MyBankAccountsCard.tsx
+            [FILE] NoticePopup.tsx
+        [DIR] icons
+            [FILE] LockIcons.tsx
+        [DIR] inventory
+            [FILE] AddDailyRecordDialog.tsx
+            [FILE] DailyRecordsTable.tsx
+            [FILE] DateQuickFilters.tsx
+            [FILE] HighAlertSettingsDialog.tsx
+        [DIR] layout
+            [FILE] AppSidebar.tsx
+            [FILE] AttendanceButton.tsx
+            [FILE] DashboardLayout.tsx
+            [FILE] SidebarBadge.tsx
+            [FILE] StoreSwitcher.tsx
+        [DIR] leads
+            [FILE] AddLeadDialog.tsx
+            [FILE] BulkAddLeadsForm.tsx
+            [FILE] BulkEditLeadsForm.tsx
+            [FILE] ConfirmLeadAsOrderModal.tsx
+            [FILE] DeleteLeadsButton.tsx
+            [FILE] DuplicateBadge.tsx
+            [FILE] ImportLeadsDialog.tsx
+            [FILE] LeadDetailSheet.tsx
+            [FILE] ManageCancelReasonsDialog.tsx
+            [FILE] TransferLeadsModal.tsx
+        [DIR] logistics
+            [FILE] BulkCourierSubmit.tsx
+            [FILE] CourierComparisonChart.tsx
+            [FILE] DeliveryRateChart.tsx
+            [FILE] GaaubesiLogisticsCard.tsx
+            [FILE] LogisticsAnalytics.tsx
+            [FILE] LogisticsInfoBox.tsx
+            [FILE] LogisticsRedirectModal.tsx
+            [FILE] LogisticsStatsCard.tsx
+            [FILE] LogisticsTable.tsx
+            [FILE] OrderHistoryTimeline.tsx
+            [FILE] OrderStatusTimeline.tsx
+            [FILE] SendToCourierDialog.tsx
+        [DIR] marketing
+            [FILE] AdSpendReferenceModal.tsx
+            [FILE] CampaignForm.tsx
+            [FILE] InfluencerForm.tsx
+            [FILE] SocialPostForm.tsx
+            [FILE] VideoProjectForm.tsx
+        [DIR] messaging
+            [FILE] WhatsAppButton.tsx
+        [DIR] mobile
+            [FILE] MobileDataCard.tsx
+            [FILE] MobileFilterDrawer.tsx
+            [FILE] MobileHeader.tsx
+            [FILE] ResponsiveFormLayout.tsx
+            [FILE] ResponsiveTable.tsx
+        [FILE] NavLink.tsx
+        [FILE] NepaliCalendar.tsx
+        [FILE] NepaliDatePicker.tsx
+        [DIR] notifications
+            [FILE] NotificationBell.tsx
+            [FILE] NotificationSettings.tsx
+            [FILE] UnifiedNotificationBell.tsx
+        [DIR] orders
+            [FILE] AdminEditOrderSheet.tsx
+            [FILE] AssignCourierModal.tsx
+            [FILE] BulkPrintView.tsx
+            [FILE] BulkStatusUpdateModal.tsx
+            [FILE] CancelOrderModal.tsx
+            [FILE] CopyOrderButton.tsx
+            [FILE] CourierSubmitModal.tsx
+            [FILE] ImportOrdersDialog.tsx
+            [FILE] MultiProductSelector.tsx
+            [FILE] OrderBulkActions.tsx
+            [FILE] OrderCommentsSection.tsx
+            [FILE] OrderEventsTimeline.tsx
+            [FILE] OrderFilters.tsx
+            [FILE] OrderHistoryTimeline.tsx
+            [FILE] PrintInvoiceView.tsx
+            [FILE] SearchableProductSelect.tsx
+            [FILE] SendToCourierModal.tsx
+            [FILE] SubmitToCourierModal.tsx
+            [FILE] UpdateOrderStatusModal.tsx
+        [DIR] pwa
+            [FILE] PWAInstallPrompt.tsx
+            [FILE] PWAUpdatePrompt.tsx
+        [DIR] reports
+            [FILE] ReportActions.tsx
+            [FILE] ReportFilters.tsx
+            [FILE] ReportSummaryCard.tsx
+            [FILE] WhatsAppShareModal.tsx
+        [DIR] settings
+            [FILE] BrandingSettingsTab.tsx
+            [FILE] DataToolsSettingsTab.tsx
+            [FILE] KnowledgeSettingsTab.tsx
+            [FILE] ModuleStoreToggle.tsx
+            [FILE] SocialBoxSettingsTab.tsx
+        [DIR] storefront
+            [FILE] ProductCard.tsx
+            [FILE] StorefrontLayout.tsx
+        [DIR] stores
+            [FILE] StoreBrandingTab.tsx
+            [FILE] StoreFormDialog.tsx
+            [FILE] StoreUsersTab.tsx
+        [DIR] tasks
+            [FILE] AddRemarkDialog.tsx
+            [FILE] CreateTaskDialog.tsx
+            [FILE] TaskDetailSheet.tsx
+            [FILE] TaskPerformanceBadge.tsx
+            [FILE] TaskPriorityBadge.tsx
+            [FILE] TaskStatusBadge.tsx
+        [DIR] ui
+            [FILE] accordion.tsx
+            [FILE] alert.tsx
+            [FILE] alert-dialog.tsx
+            [FILE] aspect-ratio.tsx
+            [FILE] avatar.tsx
+            [FILE] badge.tsx
+            [FILE] breadcrumb.tsx
+            [FILE] button.tsx
+            [FILE] calendar.tsx
+            [FILE] card.tsx
+            [FILE] carousel.tsx
+            [FILE] chart.tsx
+            [FILE] checkbox.tsx
+            [FILE] collapsible.tsx
+            [FILE] command.tsx
+            [FILE] compact-product-select.tsx
+            [FILE] context-menu.tsx
+            [FILE] data-pagination.tsx
+            [FILE] DateRangeFilter.tsx
+            [FILE] dialog.tsx
+            [FILE] drawer.tsx
+            [FILE] dropdown-menu.tsx
+            [FILE] form.tsx
+            [FILE] hover-card.tsx
+            [FILE] input.tsx
+            [FILE] input-otp.tsx
+            [FILE] label.tsx
+            [FILE] menubar.tsx
+            [FILE] navigation-menu.tsx
+            [FILE] pagination.tsx
+            [FILE] popover.tsx
+            [FILE] progress.tsx
+            [FILE] radio-group.tsx
+            [FILE] resizable.tsx
+            [FILE] scroll-area.tsx
+            [FILE] select.tsx
+            [FILE] separator.tsx
+            [FILE] sheet.tsx
+            [FILE] sidebar.tsx
+            [FILE] skeleton.tsx
+            [FILE] slider.tsx
+            [FILE] sonner.tsx
+            [FILE] switch.tsx
+            [FILE] table.tsx
+            [FILE] tabs.tsx
+            [FILE] textarea.tsx
+            [FILE] toast.tsx
+            [FILE] toaster.tsx
+            [FILE] toggle.tsx
+            [FILE] toggle-group.tsx
+            [FILE] tooltip.tsx
+            [FILE] use-toast.ts
+    [DIR] contexts
+        [FILE] AuthContext.tsx
+        [FILE] CartContext.tsx
+        [FILE] CurrentStoreContext.tsx
+        [FILE] DateModeContext.tsx
+        [FILE] StoreContext.tsx
+    [DIR] hooks
+        [FILE] useAccounting.ts
+        [FILE] useAccountingActivityLogs.ts
+        [FILE] useAccountingAssets.ts
+        [FILE] useAccountingDashboardMetrics.ts
+        [FILE] useAccountingEditAccess.ts
+        [FILE] useAccounts.ts
+        [FILE] useActiveNotices.ts
+        [FILE] useAds.ts
+        [FILE] useAdSpendReference.ts
+        [FILE] useAdsSpend.ts
+        [FILE] useAiInsights.ts
+        [FILE] useAiLeadEval.ts
+        [FILE] useAiOrderEval.ts
+        [FILE] useAiStockReorder.ts
+        [FILE] useAnalytics.ts
+        [FILE] useAssets.ts
+        [FILE] useAttendance.ts
+        [FILE] useAuditDashboard.ts
+        [FILE] useAvailableStock.ts
+        [FILE] useBackupLogs.ts
+        [FILE] useBirthdayCheck.ts
+        [FILE] useBranches.ts
+        [FILE] useBranding.ts
+        [FILE] useBreakpoint.ts
+        [FILE] useBulkCreateLeads.ts
+        [FILE] useBulkDeleteOrders.ts
+        [FILE] useCallLogs.ts
+        [FILE] useCampaigns.ts
+        [FILE] useChat.ts
+        [FILE] useClientPagination.ts
+        [FILE] useCompanyHold.ts
+        [FILE] useConfirmLeadAsOrder.ts
+        [FILE] useCostSettings.ts
+        [FILE] useCurrentStoreId.ts
+        [FILE] useCustomerActivity.ts
+        [FILE] useCustomerInsight.ts
+        [FILE] useCustomerNotes.ts
+        [FILE] useCustomers.ts
+        [FILE] useDailyPL.ts
+        [FILE] useDailyPLMetrics.ts
+        [FILE] useDailyPLRange.ts
+        [FILE] useDailyRecordMetrics.ts
+        [FILE] useDailyRecords.ts
+        [FILE] useDashboardHighAlertCount.ts
+        [FILE] useDashboardStats.ts
+        [FILE] useDataCleanup.ts
+        [FILE] useDuplicatePhoneCheck.ts
+        [FILE] useEffectiveRole.ts
+        [FILE] useEmployeeBankAccounts.ts
+        [FILE] useEmployeeDocuments.ts
+        [FILE] useFactoryReset.ts
+        [FILE] useFollowupLogs.ts
+        [FILE] useFollowupOrders.ts
+        [FILE] useFollowupReminders.ts
+        [FILE] useHighAlertData.ts
+        [FILE] useHighAlertDays.ts
+        [FILE] useHRM.ts
+        [FILE] useHRSettings.ts
+        [FILE] useInfluencers.ts
+        [FILE] useInventory.ts
+        [FILE] useInventoryActivityLogs.ts
+        [FILE] useInventorySummaryByWarehouse.ts
+        [FILE] useLeadAssignmentCounts.ts
+        [FILE] useLeadAssignmentNotifications.ts
+        [FILE] useLeadCancelReasons.ts
+        [FILE] useLeadNotifications.ts
+        [FILE] useLeads.ts
+        [FILE] useLeadSources.ts
+        [FILE] useLeaveQuota.ts
+        [FILE] useLogistics.ts
+        [FILE] useLogisticsPortalOrders.ts
+        [FILE] useLogisticsStats.ts
+        [FILE] useMessaging.ts
+        [FILE] use-mobile.tsx
+        [FILE] useModuleStoreSettings.ts
+        [FILE] useNotificationPreferences.ts
+        [FILE] useNotifications.ts
+        [FILE] useOfficeExpenses.ts
+        [FILE] useOrderComments.ts
+        [FILE] useOrderCopyTemplate.ts
+        [FILE] useOrderEvents.ts
+        [FILE] useOrderHistory.ts
+        [FILE] useOrderItems.ts
+        [FILE] useOrders.ts
+        [FILE] useOutsideValleyOrderStats.ts
+        [FILE] useParties.ts
+        [FILE] usePartyPayments.ts
+        [FILE] usePartyStatement.ts
+        [FILE] usePartyTransactions.ts
+        [FILE] usePerformanceNotifications.ts
+        [FILE] usePortalReport.ts
+        [FILE] useProductDaybookStats.ts
+        [FILE] useProductRevenueTargets.ts
+        [FILE] useProductROI.ts
+        [FILE] useProducts.ts
+        [FILE] useRBAC.ts
+        [FILE] useRTOSettings.ts
+        [FILE] useSalesAnalytics.ts
+        [FILE] useSalesByDateRange.ts
+        [FILE] useSalesRecords.ts
+        [FILE] useSidebarBadges.ts
+        [FILE] useSocialBoxLeads.ts
+        [FILE] useSocialChannels.ts
+        [FILE] useSocialPostChannels.ts
+        [FILE] useSocialPosts.ts
+        [FILE] useStaff.ts
+        [FILE] useStaffDetail.ts
+        [FILE] useStaffLeaderboard.ts
+        [FILE] useStaffPerformance.ts
+        [FILE] useStaffTargets.ts
+        [FILE] useStockMovements.ts
+        [FILE] useStoreBranding.ts
+        [FILE] useStoreDuplicateCheck.ts
+        [FILE] useStores.ts
+        [FILE] useTasks.ts
+        [FILE] useTeamChat.ts
+        [FILE] use-toast.ts
+        [FILE] useTraining.ts
+        [FILE] useTransactionCategories.ts
+        [FILE] useTransactions.ts
+        [FILE] useUserStoreAccess.ts
+        [FILE] useVideoProjects.ts
+        [FILE] useViewState.ts
+        [FILE] useWarehouseDetail.ts
+        [FILE] useWarehouses.ts
+        [FILE] useWholesalePL.ts
+    [FILE] index.css
+    [DIR] integrations
+        [DIR] supabase
+            [FILE] client.ts
+            [FILE] types.ts
+    [DIR] lib
+        [FILE] browserNotifications.ts
+        [FILE] currency.ts
+        [FILE] exportLeadsExcel.ts
+        [FILE] hrmEmailService.ts
+        [FILE] hrmNotifications.ts
+        [DIR] messaging
+            [FILE] eventHandlers.ts
+            [FILE] messageSender.ts
+            [FILE] templateRenderer.ts
+            [FILE] types.ts
+        [FILE] nepaliDate.ts
+        [FILE] notificationHelpers.ts
+        [FILE] notificationSound.ts
+        [FILE] orderSummary.ts
+        [FILE] referenceIdSearch.ts
+        [FILE] roleUtils.ts
+        [FILE] statusColors.ts
+        [FILE] storageCleanup.ts
+        [FILE] utils.ts
+    [FILE] main.tsx
+    [DIR] pages
+        [DIR] admin
+            [DIR] accounting
+                [FILE] AccountingDashboard.tsx
+                [FILE] AccountingDashboardNew.tsx
+                [FILE] AccountsManagement.tsx
+                [FILE] ActivityLog.tsx
+                [FILE] Assets.tsx
+                [FILE] AuditDashboard.tsx
+                [FILE] CashBank.tsx
+                [FILE] CategoryManagement.tsx
+                [FILE] NewDeposit.tsx
+                [FILE] NewExpense.tsx
+                [FILE] NewTransfer.tsx
+                [FILE] PartyStatement.tsx
+                [FILE] ViewTransactions.tsx
+            [FILE] AdminAds.tsx
+            [FILE] AdminAnalytics.tsx
+            [FILE] AdminBranches.tsx
+            [FILE] AdminBranding.tsx
+            [FILE] AdminCustomers.tsx
+            [FILE] AdminDataTools.tsx
+            [FILE] AdminLeads.tsx
+            [FILE] AdminLogisticsDashboard.tsx
+            [FILE] AdminLogisticsSettings.tsx
+            [FILE] AdminNotifications.tsx
+            [FILE] AdminOrderDetail.tsx
+            [FILE] AdminOrders.tsx
+            [FILE] AdminProducts.tsx
+            [FILE] AdminReports.tsx
+            [FILE] AdminSalesDashboard.tsx
+            [FILE] AdminSettings.tsx
+            [FILE] AdminStaffTargets.tsx
+            [FILE] AdminUnifiedDashboard.tsx
+            [FILE] AdminUsers.tsx
+            [FILE] AIInsights.tsx
+            [FILE] AILeads.tsx
+            [FILE] CustomerDetail.tsx
+            [DIR] logistics
+                [FILE] LogisticsControlCenter.tsx
+            [DIR] marketing
+                [FILE] Campaigns.tsx
+                [FILE] ContentCalendar.tsx
+                [FILE] InfluencerList.tsx
+                [FILE] MarketingReports.tsx
+                [FILE] SocialChannels.tsx
+                [FILE] VideoProduction.tsx
+            [DIR] messaging
+                [FILE] AdminMessagingChannels.tsx
+                [FILE] AdminMessagingLogs.tsx
+                [FILE] AdminMessagingRules.tsx
+                [FILE] AdminMessagingTemplates.tsx
+            [FILE] OrderDetail.tsx
+            [DIR] reports
+                [FILE] AiSummaryReport.tsx
+                [FILE] BankPartyReport.tsx
+                [FILE] BusinessControlReport.tsx
+                [FILE] BusinessStatusReport.tsx
+                [FILE] CallingReport.tsx
+                [FILE] DailyPerformance.tsx
+                [FILE] DayBookReport.tsx
+                [FILE] IncomeExpenseReport.tsx
+                [FILE] LeadsReport.tsx
+                [FILE] LogisticsReport.tsx
+                [FILE] ProductReport.tsx
+                [FILE] ProfitLossReport.tsx
+                [FILE] SalesReport.tsx
+                [FILE] SourceAnalysisReport.tsx
+            [FILE] ReportsHub.tsx
+            [FILE] RolesPermissions.tsx
+            [FILE] SalesActivityLog.tsx
+            [FILE] SalesSettings.tsx
+            [FILE] StaffDetail.tsx
+            [FILE] StaffPerformance.tsx
+            [FILE] StoreDetail.tsx
+            [FILE] Stores.tsx
+        [FILE] Auth.tsx
+        [DIR] calling
+            [FILE] CallingCustomers.tsx
+            [FILE] CallingDashboard.tsx
+            [FILE] CallingLeads.tsx
+            [FILE] CallingMyOrders.tsx
+            [FILE] CallingOrderDetail.tsx
+            [FILE] CallingOrders.tsx
+            [FILE] CallingReports.tsx
+        [DIR] followup
+            [FILE] FollowupDashboard.tsx
+            [FILE] FollowupOrders.tsx
+            [FILE] FollowupReports.tsx
+        [FILE] ForgotPassword.tsx
+        [DIR] hr
+            [FILE] HRDashboard.tsx
+        [DIR] hrm
+            [FILE] HRMAssets.tsx
+            [FILE] HRMAttendance.tsx
+            [FILE] HRMAttendanceLeave.tsx
+            [FILE] HRMChat.tsx
+            [FILE] HRMCompanyHold.tsx
+            [FILE] HRMCompanyInfo.tsx
+            [FILE] HRMCompanyInfoMerged.tsx
+            [FILE] HRMEmployeeDetail.tsx
+            [FILE] HRMEmployees.tsx
+            [FILE] HRMHolidays.tsx
+            [FILE] HRMLeave.tsx
+            [FILE] HRMLeaveQuota.tsx
+            [FILE] HRMNotices.tsx
+            [FILE] HRMOrgSettings.tsx
+            [FILE] HRMPayroll.tsx
+            [FILE] HRMPolicies.tsx
+            [FILE] HRMSalaryPayroll.tsx
+            [FILE] HRMSalarySlip.tsx
+            [FILE] HRMSettings.tsx
+            [FILE] HRMStaffDocuments.tsx
+            [FILE] HRMTasks.tsx
+            [FILE] HRMTeamStructure.tsx
+            [FILE] KnowledgeCenterCourseDetail.tsx
+            [FILE] KnowledgeCenterCourses.tsx
+            [FILE] KnowledgeCenterReports.tsx
+        [FILE] Index.tsx
+        [FILE] InstallApp.tsx
+        [DIR] inventory
+            [FILE] AIStockReorder.tsx
+            [FILE] DailyPL.tsx
+            [FILE] InventoryActivityLog.tsx
+            [FILE] Parties.tsx
+            [FILE] StockMovements.tsx
+            [FILE] StockSummary.tsx
+            [FILE] WarehouseDetail.tsx
+            [FILE] Warehouses.tsx
+        [DIR] leads
+            [FILE] LeadsAll.tsx
+            [FILE] LeadsDashboard.tsx
+            [FILE] LeadsFollowup.tsx
+            [FILE] LeadsReports.tsx
+        [DIR] logistics
+            [FILE] CourierDetailPage.tsx
+            [FILE] LogisticsDashboard.tsx
+            [FILE] LogisticsDashboardMain.tsx
+            [FILE] LogisticsInsideValley.tsx
+            [FILE] LogisticsOrders.tsx
+            [FILE] LogisticsOutsideValley.tsx
+            [FILE] LogisticsPortalOrders.tsx
+        [DIR] manager
+            [FILE] ManagerDashboard.tsx
+        [DIR] marketing
+            [FILE] MarketingDashboard.tsx
+        [DIR] myhr
+            [FILE] MyHRAttendance.tsx
+            [FILE] MyHRAttendanceLeave.tsx
+            [FILE] MyHRCompanyInfo.tsx
+            [FILE] MyHRDashboard.tsx
+            [FILE] MyHRDocuments.tsx
+            [FILE] MyHRHolidays.tsx
+            [FILE] MyHRLeave.tsx
+            [FILE] MyHRPolicies.tsx
+            [FILE] MySavings.tsx
+            [FILE] MyTasks.tsx
+        [FILE] NotFound.tsx
+        [DIR] settings
+            [FILE] MyProfile.tsx
+            [FILE] NotificationSettingsPage.tsx
+        [FILE] SetupAdmin.tsx
+        [DIR] staff
+            [FILE] StaffSelfService.tsx
+        [DIR] storefront
+            [FILE] CartPage.tsx
+            [FILE] HomePage.tsx
+            [FILE] ProductDetailPage.tsx
+            [FILE] ShopPage.tsx
+        [DIR] training
+            [FILE] CoursePlayer.tsx
+            [FILE] CourseQuiz.tsx
+            [FILE] MyCertificates.tsx
+            [FILE] MyCourses.tsx
+        [FILE] UpdatePassword.tsx
+    [DIR] services
+        [FILE] courierAPI.ts
+        [FILE] courierExportService.ts
+        [FILE] courierSubmissionService.ts
+        [FILE] orderService.ts
+        [FILE] orderStatusService.ts
+    [DIR] types
+        [FILE] ad-bs-date-conversion.d.ts
+    [FILE] vite-env.d.ts
+[DIR] supabase
+    [FILE] config.toml
+    [DIR] functions
+        [DIR] _shared
+            [FILE] cors.ts
+        [DIR] ai-evaluate-lead
+            [FILE] index.ts
+        [DIR] ai-evaluate-order
+            [FILE] index.ts
+        [DIR] ai-insights
+            [FILE] index.ts
+        [DIR] ai-report-summary
+            [FILE] index.ts
+        [DIR] ai-stock-reorder
+            [FILE] index.ts
+        [DIR] backfill-absent-records
+            [FILE] index.ts
+        [DIR] bootstrap-admin
+            [FILE] index.ts
+        [DIR] courier-gaaubesi-create
+            [FILE] index.ts
+        [DIR] courier-gaaubesi-track
+            [FILE] index.ts
+        [DIR] courier-gaaubesi-webhook
+            [FILE] index.ts
+        [DIR] courier-ncm-create
+            [FILE] index.ts
+        [DIR] courier-webhook
+            [FILE] index.ts
+        [DIR] courier-webhooks
+            [FILE] index.ts
+        [DIR] create-saturday-records
+            [FILE] index.ts
+        [DIR] create-user
+            [FILE] index.ts
+        [DIR] factory-reset
+            [FILE] index.ts
+        [DIR] fetch-socialbox-leads
+            [FILE] index.ts
+        [DIR] impersonate-user
+            [FILE] index.ts
+        [DIR] mark-absent-employees
+            [FILE] index.ts
+        [DIR] reset-user-password
+            [FILE] index.ts
+        [DIR] restore-backup
+            [FILE] index.ts
+        [DIR] scheduled-backup
+            [FILE] index.ts
+        [DIR] send-hrm-email
+            [FILE] index.ts
+        [DIR] send-to-courier
+            [FILE] index.ts
+        [DIR] send-verification-email
+            [FILE] index.ts
+        [DIR] test-courier-connection
+            [FILE] index.ts
+        [DIR] update-user-email
+            [FILE] index.ts
+    [DIR] migrations
+        [FILE] 20251207100032_remix_migration_from_pg_dump.sql
+        [FILE] 20251207101512_4add0f5b-3915-45c7-a9b5-068e9d1b1186.sql
+        [FILE] 20251207101700_fc1c1f16-0b78-483c-8b43-5a5742dd2ab4.sql
+        [FILE] 20251207102147_b52c968d-6a2f-4acc-bc5a-d589c21c2b21.sql
+        [FILE] 20251207122642_e6cc69dc-c7ed-4218-a518-74d016a8ce85.sql
+        [FILE] 20251207125459_237072fd-eac1-4f16-b108-982fff152499.sql
+        [FILE] 20251207130233_273296f3-5fc6-40c1-8b00-5ec449a1ab97.sql
+        [FILE] 20251207130348_fbe3b04e-a785-4c09-bc95-c2d67c1d59ca.sql
+        [FILE] 20251207153628_40320ec6-29ad-41cd-bb4f-a393c0a8eeb5.sql
+        [FILE] 20251207153658_227e89e2-7f85-4b5c-ae38-0578567513d7.sql
+        [FILE] 20251207174435_4afae44c-c88b-456f-abca-cc1b94eb6b22.sql
+        [FILE] 20251207175843_47aca0b2-717d-4420-8fb3-9015f3cb79c4.sql
+        [FILE] 20251207180612_0f2727f3-c87c-43f2-a500-cd3592e74625.sql
+        [FILE] 20251207181100_d459e964-3c13-45df-ab52-c6ff70a5ee53.sql
+        [FILE] 20251208083417_3f5dfb99-c5b4-4074-93d3-e36f54f5bffe.sql
+        [FILE] 20251208091439_d408d757-eff3-4225-afa8-fabfd72a1b46.sql
+        [FILE] 20251208104639_25dcc8a6-5ad6-4662-8cca-4c7cb86da94b.sql
+        [FILE] 20251208114805_af8ad6e0-9f3c-45a1-a3ea-cccd2cdafe02.sql
+        [FILE] 20251208122033_b87db611-9783-4ea6-a485-dea2969d7d2a.sql
+        [FILE] 20251208134041_b5d7a307-b138-42f2-ab70-eaa0e16524a4.sql
+        [FILE] 20251208145514_173f82ac-4bd1-4e76-8419-ea7fdcab0d18.sql
+        [FILE] 20251208152413_1eda98fb-6498-4979-a069-fb647c7c3ac5.sql
+        [FILE] 20251208152657_a4af96e6-82e1-42c3-a5fa-4bc43df2b345.sql
+        [FILE] 20251208152848_9a8274e0-247d-44a8-b7ed-5415c718332e.sql
+        [FILE] 20251208153105_70f9f19f-56a4-4925-97aa-8d02a055579b.sql
+        [FILE] 20251208160707_5cae6696-2893-43c4-8a25-7494214bf99a.sql
+        [FILE] 20251208163549_a8b3afdd-82a3-40fd-9bc3-a1597ba7ed3e.sql
+        [FILE] 20251208163952_b4176519-839f-477e-a7d9-b69cd23520a9.sql
+        [FILE] 20251208164656_c83941ed-27aa-463d-930c-95b875464da4.sql
+        [FILE] 20251209054722_1f1629de-f535-4521-9eb9-5f3bfa708fa9.sql
+        [FILE] 20251209062831_0d5800bc-be69-4b37-b70d-0eb630a4d4bd.sql
+        [FILE] 20251209063259_9328439b-bb07-4957-a499-d0218e8e8785.sql
+        [FILE] 20251209073841_f419f4e8-e58e-45a1-a946-0be8296b531d.sql
+        [FILE] 20251209074905_1f963433-b438-4511-b81c-09f31d6f516b.sql
+        [FILE] 20251209075453_f6a538c7-98a1-47b9-ac23-66ceee271c36.sql
+        [FILE] 20251209084033_ad701115-4061-471e-a6c0-f26d821af8d4.sql
+        [FILE] 20251209084923_48462b1e-1fdc-483f-aeb3-aaeada3817cf.sql
+        [FILE] 20251209085526_a27c5ccb-e1a8-431d-834e-33c031e02a99.sql
+        [FILE] 20251209090023_74a603c4-7d49-4055-a024-256de22f7340.sql
+        [FILE] 20251209090542_9663e023-9e47-4523-8d1c-51e4327bef52.sql
+        [FILE] 20251209091322_e15a683c-ccde-4dd3-b454-7b563aa02e3d.sql
+        [FILE] 20251209092605_09f7dc5c-87b5-402e-95a2-b9812a81674a.sql
+        [FILE] 20251209092752_b4c54059-76c1-46d6-92ed-ccfd02cb3747.sql
+        [FILE] 20251209095500_c3b31565-01fb-448f-bc60-e8aeb449cf51.sql
+        [FILE] 20251209101409_4e77168d-8594-4057-b462-8cb02db3b392.sql
+        [FILE] 20251209102610_dd765d44-5fb0-4092-a114-b7136697890c.sql
+        [FILE] 20251209103309_9f622657-c6bd-4f2a-8bca-15ee31336396.sql
+        [FILE] 20251209103533_f7a85cea-c2d7-4723-9a65-d665ed5fd32b.sql
+        [FILE] 20251209104727_481f2115-c477-4592-9411-6fbf26dfede1.sql
+        [FILE] 20251209111343_ceeffe70-a4fc-478a-a1cc-fcf0c64a84cc.sql
+        [FILE] 20251209111359_9f5ce5a7-ea61-4122-b3b1-37006eb02ca0.sql
+        [FILE] 20251209111703_c3ada679-3d4a-4882-8f0a-f1425657e03b.sql
+        [FILE] 20251209160326_ab3e3f1a-224f-407c-ba25-0cc22ea25e55.sql
+        [FILE] 20251209160342_3d15bb8e-ff2f-449a-bc18-9b7a7c9af006.sql
+        [FILE] 20251210031444_8f417a96-c4ff-4ac3-8c54-e48f291a1890.sql
+        [FILE] 20251210031605_00470362-ca02-4055-bf7b-28bb1f629d22.sql
+        [FILE] 20251210034920_7366a146-9082-4ee6-9e18-b8fd82d3e729.sql
+        [FILE] 20251210055905_b7fb476a-365a-498a-8f1c-341183af0c5c.sql
+        [FILE] 20251210061030_1e724d28-0a23-4bd7-9d62-40afa5352a52.sql
+        [FILE] 20251210073629_b84cbd25-9314-4f1a-ae63-3ab5d7a5af2b.sql
+        [FILE] 20251210095458_71aeba20-5a3d-49b6-9a14-4611abcdb5b7.sql
+        [FILE] 20251210095949_06ac8517-2beb-4041-88c2-4223196593eb.sql
+        [FILE] 20251210155717_0d99224e-126a-4bff-8475-25ea549be3c4.sql
+        [FILE] 20251210160701_b9f81de4-1f3d-4799-bc3c-60c8854e1c37.sql
+        [FILE] 20251211084207_cade8eb4-8d66-4c32-8550-d6e0ff99db7a.sql
+        [FILE] 20251211084446_027da53b-e7df-4fef-9f97-2150f640e9e5.sql
+        [FILE] 20251211085103_eb9f240d-e69e-473e-b503-84021fa776e6.sql
+        [FILE] 20251211085326_907fcafb-843e-411d-b04a-ecdafbc72f8c.sql
+        [FILE] 20251211085544_12a09060-9f9a-4bf0-a70a-71b382438cd0.sql
+        [FILE] 20251211090301_0e677a99-1a07-4caf-b7ff-5ec942284420.sql
+        [FILE] 20251211090501_6db83e78-8e55-4181-8ce3-da9b93cd915d.sql
+        [FILE] 20251211090556_d6d67657-11a4-4d39-83b2-41135d4054a8.sql
+        [FILE] 20251211090712_f12ee736-52da-4dd5-a4f6-6ddfba4e1e85.sql
+        [FILE] 20251211092729_30d928da-3fb6-4692-89fa-84c7cb070d7c.sql
+        [FILE] 20251211121744_b0f8875e-b2a1-4e28-966f-260d1f6dcf24.sql
+        [FILE] 20251211145215_6ebf94d4-1867-401f-a496-2f954c0c8465.sql
+        [FILE] 20251212054058_1927dcb6-4ad8-4fa3-8000-538983eb5e96.sql
+        [FILE] 20251212054119_a8eeda0d-41f6-40cf-9c25-1f4dc1b7a957.sql
+        [FILE] 20251212054915_d711b910-5d45-4abb-bc36-f284aa214125.sql
+        [FILE] 20251212055120_4139a67b-bb26-46ab-814c-a2ee1f63aa2e.sql
+        [FILE] 20251212070236_53e7bbf3-32b1-45fc-8111-4ce777a27331.sql
+        [FILE] 20251212070625_fa4507ff-9750-4047-939c-37441c28dc38.sql
+        [FILE] 20251212073506_7e17e470-961b-42c8-a494-c00e76618383.sql
+        [FILE] 20251212090219_cc1c236d-a09d-4091-b56f-59339bd9a541.sql
+        [FILE] 20251212094158_f04b24cd-382e-4be1-8f5b-585db02ca7e9.sql
+        [FILE] 20251212153848_e9be7a01-dd27-4002-a585-25e97122b625.sql
+        [FILE] 20251212170623_6e661b7d-865d-4161-b927-f416653c2a1f.sql
+        [FILE] 20251212172326_ae87e399-39bd-4137-a63d-dc866053a43d.sql
+        [FILE] 20251213054713_e0181679-f437-482b-bf8d-a906abad6426.sql
+        [FILE] 20251213061628_582ed590-f984-4aed-93cf-4e8e94717d7d.sql
+        [FILE] 20251213065949_f588882e-eee0-424f-bbd4-32d0b58330a5.sql
+        [FILE] 20251213073637_b3a80f69-0016-4dd2-86fc-64882c9713c9.sql
+        [FILE] 20251213105352_c9d1aebc-fc17-46fd-ae11-66da522676ea.sql
+        [FILE] 20251213134055_f05c6c9c-48de-4fcf-8419-3db69d672cb6.sql
+        [FILE] 20251213160230_a9ca3966-bf2f-468a-8af9-f56109be9af1.sql
+        [FILE] 20251214052110_dc1527ce-c412-4e39-95e6-b2d15ee90496.sql
+        [FILE] 20251214070739_a8f0ae8e-f5dd-4f38-85b8-c0beb2599606.sql
+        [FILE] 20251214100913_410975aa-a662-43bf-998a-870d610a7143.sql
+        [FILE] 20251214103320_e57ecb7b-9728-489f-8ec7-17d5ca1256af.sql
+        [FILE] 20251214145638_bd04a0d7-6577-43b8-9956-10c2541c1b79.sql
+        [FILE] 20251214145742_a9810838-b435-43d0-9507-e5bf37ca9c2a.sql
+        [FILE] 20251215060653_633fd582-1099-479d-b909-2af70001e596.sql
+        [FILE] 20251215060733_0f94389b-cb54-4ca9-9d56-2f8df742e5bd.sql
+        [FILE] 20251215080932_d130498f-d017-4ac4-bb5b-71f0587caa98.sql
+        [FILE] 20251215094904_1b91aac9-b644-44e3-89b9-bd9bb143310d.sql
+        [FILE] 20251216101249_584e13e9-a1d3-4279-8f19-8d1ec19c0de1.sql
+        [FILE] 20251216105655_e9f256c4-f11b-43df-9037-d013e60519c7.sql
+        [FILE] 20251221055943_7b8e1424-5b84-4b16-bfeb-f47063c1099e.sql
+        [FILE] 20251227150311_e0aa6772-358c-4a31-9c1b-e985155f8877.sql
+        [FILE] 20251227152921_4ba82f5e-a3db-42f3-abee-44d4323eae07.sql
+        [FILE] 20251227154823_c18e9fa0-4be3-4d63-a68b-fc967dacdf34.sql
+        [FILE] 20251227161105_a8570c83-8351-4346-bc33-f51582b8f608.sql
+        [FILE] 20251227161641_b204ce63-32f8-49ce-8c7b-25851999532f.sql
+        [FILE] 20251228115819_b129f214-337a-4711-967c-360108bea5e8.sql
+        [FILE] 20251228115836_c896e2b6-7c14-4142-ae88-188dafd3108b.sql
+        [FILE] 20251231064434_dbdd4a2d-0664-4bb7-900e-751f53484d1b.sql
+        [FILE] 20260101063740_67c53805-65dc-4ba9-8f53-f7421132f16b.sql
+        [FILE] 20260101131709_93577b97-6829-45b1-ac47-1243a64630ed.sql
+        [FILE] 20260102073258_7eef1f4a-15a9-4135-a746-a25a2b6eb0f6.sql
+        [FILE] 20260102153315_f0d83db7-1af0-488c-acb1-33257c39a492.sql
+        [FILE] 20260102154434_26c42e08-4e7d-42a9-af05-b1cdcc564950.sql
+        [FILE] 20260102162138_08fc7231-98ee-4a69-8e7b-4e9e8fc7dc96.sql
+        [FILE] 20260102170509_0c1d1d62-4cba-4952-99f7-b0772dcea9f2.sql
+        [FILE] 20260104071027_0d7aaf4e-2ee6-4153-aff6-f2ed292cb2bc.sql
+        [FILE] 20260104072355_0f5a7504-e915-4db1-b04b-0e5fdcb43846.sql
+        [FILE] 20260105051151_b61ff38b-9442-4a8a-972f-55db674de052.sql
+        [FILE] 20260105055805_f676a311-9c91-4892-bfa6-ae82ad5fc03d.sql
+        [FILE] 20260105063541_dfdca00d-745c-4a05-94e0-1dc33252cf1e.sql
+        [FILE] 20260105080439_45d986bc-7f7c-45ed-9824-06b3167b0473.sql
+        [FILE] 20260105091936_dcaac9e9-0a43-4d8d-863d-8595731d9c07.sql
+        [FILE] 20260105103700_5f1a06d4-fa6d-4e51-b49e-fd90c54dd592.sql
+        [FILE] 20260105115335_2205cf53-6457-408a-8fff-1b116d3f5632.sql
+        [FILE] 20260105170250_6361f099-c6ce-42b4-a251-b1d809413874.sql
+        [FILE] 20260106041415_530102eb-7a49-49eb-b225-67859241e065.sql
+        [FILE] 20260107182810_b2e3b9dd-6e83-44fb-b1c7-32183e11fa1a.sql
+        [FILE] 20260108105358_670d7c7c-2e46-43cf-8fd1-224060a73040.sql
+        [FILE] 20260108111323_5cf91979-5515-4d3e-bc48-caec3583b628.sql
+        [FILE] 20260108111849_bfb5717c-7322-4028-b256-1cc8054550fd.sql
+        [FILE] 20260108113151_c47ddf7e-d1b2-400b-bee9-d5c91909e98a.sql
+        [FILE] 20260108113646_d174319e-8b0a-49cb-878e-0d27f282012a.sql
+        [FILE] 20260108115020_9a5d0e55-ece6-41d9-9e3b-18a9ee169f13.sql
+        [FILE] 20260113083541_5d82b42f-001b-4a19-9557-ae238e52f5b7.sql
+        [FILE] 20260114054218_26aa9b98-01a7-4b1a-94c0-8830f8554e31.sql
+        [FILE] 20260114054952_0732f02a-ee45-4082-a0fb-894106e38efb.sql
+        [FILE] 20260114055810_afc5937f-0def-4391-b83a-f96d8b8e9955.sql
+        [FILE] 20260114055925_68127110-c023-435f-b8b7-88ecea6eed8e.sql
+        [FILE] 20260114060731_04850656-096c-411d-9ebc-e7692ae664d7.sql
+        [FILE] 20260114061231_129fd968-190d-41bd-9bd4-7397be8e1e2a.sql
+        [FILE] 20260114061345_0c76db78-4d00-44db-bbdd-d7658a36d10d.sql
+        [FILE] 20260114061728_58a4c506-2905-41c4-ae8d-908ae570bb09.sql
+        [FILE] 20260116072107_7fde88a7-fa5c-41fc-9b4d-16b67f3e989e.sql
+        [FILE] 20260116075313_1f1b6611-b01c-4031-aeb0-950125409492.sql
+        [FILE] 20260120100522_5d37dada-be82-434d-a439-4096c4121fde.sql
+        [FILE] 20260120114721_8956493c-2b7e-45e7-b37f-3a499fc44e7a.sql
+        [FILE] 20260120115712_3271f105-64e2-4ed6-8168-a4ceb0dfa35d.sql
+        [FILE] 20260120115725_14264afd-21bb-4956-a90b-97127f432f74.sql
+        [FILE] 20260120124916_7da3368d-7c1d-410c-8b13-58e0e184c1dc.sql
+        [FILE] 20260121093457_b3e56d9f-62f4-4f38-8081-e9d1763722b4.sql
+        [FILE] 20260121095052_fb44b6a8-d149-4c26-9583-483e0641c82d.sql
+        [FILE] 20260121095444_2b98faae-295e-448f-a921-6446d1ad7356.sql
+        [FILE] 20260121095458_adb08f05-c8f5-48dc-9cf6-e926dc9c2269.sql
+        [FILE] 20260212095042_7565dc68-cb45-4d58-aadc-59b7a445c43a.sql
+        [FILE] 20260216075603_a598a1e9-9e21-4fbb-a92b-893c25116a88.sql
+        [FILE] 20260216081350_09c031c8-b905-4c08-9b35-fae039cd7b76.sql
+        [FILE] 20260216082442_0e0300ad-686a-4f2b-9528-9cc6edec8e81.sql
+        [FILE] 20260220105348_b70f296d-5443-4d08-a5a3-4bb3a9230527.sql
+        [FILE] 20260220113152_51b76bd3-5582-4c63-9483-b6d83563f975.sql
+        [FILE] 20260223143701_37688f73-8547-4523-8e38-86dd67a0d9b3.sql
+        [FILE] 20260225065457_b6096247-ac73-482b-ba24-5af9eff01440.sql
+        [FILE] 20260225073301_b5bc9431-bc0b-4494-a87f-e7fbbeb8c338.sql
+        [FILE] 20260225102313_4f9e6105-ec6f-4a92-800b-de1159a1752f.sql
+        [FILE] 20260225104743_a0ba6974-5bc4-4a62-b807-23fc6ba18064.sql
+        [FILE] 20260226064910_61472a84-c7cc-46f2-8785-492ee89c22cf.sql
+        [FILE] 20260226070144_d81d30d9-7e6e-49cc-aa71-5c5148524d6c.sql
+        [FILE] 20260226070605_671d4d57-dec4-43a0-8e41-3475a471f93b.sql
+        [FILE] 20260228095218_fadd4de0-8954-4ac9-868f-16be577801a4.sql
+        [FILE] 20260308092216_c8b72fb5-65df-4e5f-98cf-1259ef1125ed.sql
+        [FILE] 20260309082508_c80b2a0e-a795-4729-9fbc-355d48850d1f.sql
+        [FILE] 20260309094807_78594413-04fb-48dc-8aa6-2c5145275ba8.sql
+        [FILE] 20260311102248_08b3257f-5443-47c9-bdf0-a00b5804642b.sql
+        [FILE] 20260311104350_fb50ebc4-e94a-47d6-9f65-f6366c0bb39f.sql
+        [FILE] 20260319054204_fa969f41-b5c9-4135-856d-103cd428e997.sql
+        [FILE] 20260324054414_fc06634c-a6fc-43d7-a019-297ea09fe376.sql
+        [FILE] 20260324054558_1220e126-78c2-44a4-9f3a-94c79d39f294.sql
+        [FILE] 20260324054618_7308de16-e575-4d9b-9d1e-d3c3c6099c70.sql
+        [FILE] 20260324055641_631991a5-0f4d-4c1c-8d76-719a87e831a9.sql
+        [FILE] 20260426083530_cb972057-ac82-4415-977a-a29468ddfd4f.sql
+        [FILE] 20260603092023_1b10381b-f35f-4ada-9f8c-1fe2340443ae.sql
+        [FILE] 20260611035552_bfc58db6-b691-4933-8f92-b6c58dfacc79.sql
+[FILE] tailwind.config.ts
+[FILE] tsconfig.app.json
+[FILE] tsconfig.json
+[FILE] tsconfig.node.json
+[FILE] vite.config.ts
+
+RECENTLY MODIFIED FILES
+=======================
+2026-06-18 15:02:43 | MPG-ERP-COMPLETE-SCAN.txt
+2026-06-18 14:50:17 | mpg-full-audit.ps1
+2026-06-18 14:39:55 | vite.config.ts
+2026-06-18 14:39:55 | tsconfig.node.json
+2026-06-18 14:39:55 | tsconfig.json
+2026-06-18 14:39:55 | tailwind.config.ts
+2026-06-18 14:39:55 | tsconfig.app.json
+2026-06-18 14:39:55 | supabase\migrations\20260611035552_bfc58db6-b691-4933-8f92-b6c58dfacc79.sql
+2026-06-18 14:39:55 | supabase\migrations\20260603092023_1b10381b-f35f-4ada-9f8c-1fe2340443ae.sql
+2026-06-18 14:39:55 | supabase\migrations\20260426083530_cb972057-ac82-4415-977a-a29468ddfd4f.sql
+2026-06-18 14:39:55 | supabase\migrations\20260324055641_631991a5-0f4d-4c1c-8d76-719a87e831a9.sql
+2026-06-18 14:39:55 | supabase\migrations\20260324054618_7308de16-e575-4d9b-9d1e-d3c3c6099c70.sql
+2026-06-18 14:39:55 | supabase\migrations\20260324054558_1220e126-78c2-44a4-9f3a-94c79d39f294.sql
+2026-06-18 14:39:55 | supabase\migrations\20260324054414_fc06634c-a6fc-43d7-a019-297ea09fe376.sql
+2026-06-18 14:39:55 | supabase\migrations\20260311104350_fb50ebc4-e94a-47d6-9f65-f6366c0bb39f.sql
+2026-06-18 14:39:55 | supabase\migrations\20260319054204_fa969f41-b5c9-4135-856d-103cd428e997.sql
+2026-06-18 14:39:55 | supabase\migrations\20260311102248_08b3257f-5443-47c9-bdf0-a00b5804642b.sql
+2026-06-18 14:39:55 | supabase\migrations\20260309094807_78594413-04fb-48dc-8aa6-2c5145275ba8.sql
+2026-06-18 14:39:55 | supabase\migrations\20260308092216_c8b72fb5-65df-4e5f-98cf-1259ef1125ed.sql
+2026-06-18 14:39:55 | supabase\migrations\20260309082508_c80b2a0e-a795-4729-9fbc-355d48850d1f.sql
+2026-06-18 14:39:55 | supabase\migrations\20260228095218_fadd4de0-8954-4ac9-868f-16be577801a4.sql
+2026-06-18 14:39:55 | supabase\migrations\20260226070605_671d4d57-dec4-43a0-8e41-3475a471f93b.sql
+2026-06-18 14:39:55 | supabase\migrations\20260226070144_d81d30d9-7e6e-49cc-aa71-5c5148524d6c.sql
+2026-06-18 14:39:55 | supabase\migrations\20260226064910_61472a84-c7cc-46f2-8785-492ee89c22cf.sql
+2026-06-18 14:39:55 | supabase\migrations\20260225104743_a0ba6974-5bc4-4a62-b807-23fc6ba18064.sql
+2026-06-18 14:39:55 | supabase\migrations\20260225102313_4f9e6105-ec6f-4a92-800b-de1159a1752f.sql
+2026-06-18 14:39:55 | supabase\migrations\20260216075603_a598a1e9-9e21-4fbb-a92b-893c25116a88.sql
+2026-06-18 14:39:55 | supabase\migrations\20260216081350_09c031c8-b905-4c08-9b35-fae039cd7b76.sql
+2026-06-18 14:39:55 | supabase\migrations\20260216082442_0e0300ad-686a-4f2b-9528-9cc6edec8e81.sql
+2026-06-18 14:39:55 | supabase\migrations\20260121095444_2b98faae-295e-448f-a921-6446d1ad7356.sql
+2026-06-18 14:39:55 | supabase\migrations\20260121095458_adb08f05-c8f5-48dc-9cf6-e926dc9c2269.sql
+2026-06-18 14:39:55 | supabase\migrations\20260212095042_7565dc68-cb45-4d58-aadc-59b7a445c43a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260220113152_51b76bd3-5582-4c63-9483-b6d83563f975.sql
+2026-06-18 14:39:55 | supabase\migrations\20260223143701_37688f73-8547-4523-8e38-86dd67a0d9b3.sql
+2026-06-18 14:39:55 | supabase\migrations\20260225065457_b6096247-ac73-482b-ba24-5af9eff01440.sql
+2026-06-18 14:39:55 | supabase\migrations\20260225073301_b5bc9431-bc0b-4494-a87f-e7fbbeb8c338.sql
+2026-06-18 14:39:55 | supabase\migrations\20260220105348_b70f296d-5443-4d08-a5a3-4bb3a9230527.sql
+2026-06-18 14:39:55 | supabase\migrations\20260121093457_b3e56d9f-62f4-4f38-8081-e9d1763722b4.sql
+2026-06-18 14:39:55 | supabase\migrations\20260121095052_fb44b6a8-d149-4c26-9583-483e0641c82d.sql
+2026-06-18 14:39:55 | supabase\migrations\20260120115725_14264afd-21bb-4956-a90b-97127f432f74.sql
+2026-06-18 14:39:55 | supabase\migrations\20260120114721_8956493c-2b7e-45e7-b37f-3a499fc44e7a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260120115712_3271f105-64e2-4ed6-8168-a4ceb0dfa35d.sql
+2026-06-18 14:39:55 | supabase\migrations\20260120100522_5d37dada-be82-434d-a439-4096c4121fde.sql
+2026-06-18 14:39:55 | supabase\migrations\20260120124916_7da3368d-7c1d-410c-8b13-58e0e184c1dc.sql
+2026-06-18 14:39:55 | supabase\migrations\20260116075313_1f1b6611-b01c-4031-aeb0-950125409492.sql
+2026-06-18 14:39:55 | supabase\migrations\20260116072107_7fde88a7-fa5c-41fc-9b4d-16b67f3e989e.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114061345_0c76db78-4d00-44db-bbdd-d7658a36d10d.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114060731_04850656-096c-411d-9ebc-e7692ae664d7.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114055925_68127110-c023-435f-b8b7-88ecea6eed8e.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114061231_129fd968-190d-41bd-9bd4-7397be8e1e2a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114061728_58a4c506-2905-41c4-ae8d-908ae570bb09.sql
+2026-06-18 14:39:55 | supabase\migrations\20260113083541_5d82b42f-001b-4a19-9557-ae238e52f5b7.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114054218_26aa9b98-01a7-4b1a-94c0-8830f8554e31.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108115020_9a5d0e55-ece6-41d9-9e3b-18a9ee169f13.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108113151_c47ddf7e-d1b2-400b-bee9-d5c91909e98a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108113646_d174319e-8b0a-49cb-878e-0d27f282012a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114055810_afc5937f-0def-4391-b83a-f96d8b8e9955.sql
+2026-06-18 14:39:55 | supabase\migrations\20260114054952_0732f02a-ee45-4082-a0fb-894106e38efb.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108105358_670d7c7c-2e46-43cf-8fd1-224060a73040.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108111323_5cf91979-5515-4d3e-bc48-caec3583b628.sql
+2026-06-18 14:39:55 | supabase\migrations\20260108111849_bfb5717c-7322-4028-b256-1cc8054550fd.sql
+2026-06-18 14:39:55 | supabase\migrations\20260107182810_b2e3b9dd-6e83-44fb-b1c7-32183e11fa1a.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105170250_6361f099-c6ce-42b4-a251-b1d809413874.sql
+2026-06-18 14:39:55 | supabase\migrations\20260106041415_530102eb-7a49-49eb-b225-67859241e065.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105115335_2205cf53-6457-408a-8fff-1b116d3f5632.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105103700_5f1a06d4-fa6d-4e51-b49e-fd90c54dd592.sql
+2026-06-18 14:39:55 | supabase\migrations\20260104071027_0d7aaf4e-2ee6-4153-aff6-f2ed292cb2bc.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105051151_b61ff38b-9442-4a8a-972f-55db674de052.sql
+2026-06-18 14:39:55 | supabase\migrations\20260104072355_0f5a7504-e915-4db1-b04b-0e5fdcb43846.sql
+2026-06-18 14:39:55 | supabase\migrations\20260102162138_08fc7231-98ee-4a69-8e7b-4e9e8fc7dc96.sql
+2026-06-18 14:39:55 | supabase\migrations\20260102154434_26c42e08-4e7d-42a9-af05-b1cdcc564950.sql
+2026-06-18 14:39:55 | supabase\migrations\20260102170509_0c1d1d62-4cba-4952-99f7-b0772dcea9f2.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105091936_dcaac9e9-0a43-4d8d-863d-8595731d9c07.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105063541_dfdca00d-745c-4a05-94e0-1dc33252cf1e.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105080439_45d986bc-7f7c-45ed-9824-06b3167b0473.sql
+2026-06-18 14:39:55 | supabase\migrations\20260105055805_f676a311-9c91-4892-bfa6-ae82ad5fc03d.sql
+2026-06-18 14:39:55 | supabase\migrations\20251228115819_b129f214-337a-4711-967c-360108bea5e8.sql
+2026-06-18 14:39:55 | supabase\migrations\20251231064434_dbdd4a2d-0664-4bb7-900e-751f53484d1b.sql
+2026-06-18 14:39:55 | supabase\migrations\20251228115836_c896e2b6-7c14-4142-ae88-188dafd3108b.sql
+2026-06-18 14:39:55 | supabase\migrations\20251227154823_c18e9fa0-4be3-4d63-a68b-fc967dacdf34.sql
+2026-06-18 14:39:55 | supabase\migrations\20251227161105_a8570c83-8351-4346-bc33-f51582b8f608.sql
+2026-06-18 14:39:55 | supabase\migrations\20251227161641_b204ce63-32f8-49ce-8c7b-25851999532f.sql
+2026-06-18 14:39:55 | supabase\migrations\20260102073258_7eef1f4a-15a9-4135-a746-a25a2b6eb0f6.sql
+2026-06-18 14:39:55 | supabase\migrations\20260102153315_f0d83db7-1af0-488c-acb1-33257c39a492.sql
+2026-06-18 14:39:55 | supabase\migrations\20260101063740_67c53805-65dc-4ba9-8f53-f7421132f16b.sql
+2026-06-18 14:39:55 | supabase\migrations\20260101131709_93577b97-6829-45b1-ac47-1243a64630ed.sql
+2026-06-18 14:39:55 | supabase\migrations\20251227152921_4ba82f5e-a3db-42f3-abee-44d4323eae07.sql
+2026-06-18 14:39:55 | supabase\migrations\20251221055943_7b8e1424-5b84-4b16-bfeb-f47063c1099e.sql
+2026-06-18 14:39:55 | supabase\migrations\20251227150311_e0aa6772-358c-4a31-9c1b-e985155f8877.sql
+2026-06-18 14:39:55 | supabase\migrations\20251215094904_1b91aac9-b644-44e3-89b9-bd9bb143310d.sql
+2026-06-18 14:39:55 | supabase\migrations\20251215060733_0f94389b-cb54-4ca9-9d56-2f8df742e5bd.sql
+2026-06-18 14:39:55 | supabase\migrations\20251215080932_d130498f-d017-4ac4-bb5b-71f0587caa98.sql
+2026-06-18 14:39:55 | supabase\migrations\20251216101249_584e13e9-a1d3-4279-8f19-8d1ec19c0de1.sql
+2026-06-18 14:39:55 | supabase\migrations\20251215060653_633fd582-1099-479d-b909-2af70001e596.sql
+2026-06-18 14:39:55 | supabase\migrations\20251216105655_e9f256c4-f11b-43df-9037-d013e60519c7.sql
+2026-06-18 14:39:55 | supabase\migrations\20251214145742_a9810838-b435-43d0-9507-e5bf37ca9c2a.sql
+2026-06-18 14:39:55 | supabase\migrations\20251214145638_bd04a0d7-6577-43b8-9956-10c2541c1b79.sql
+2026-06-18 14:39:55 | supabase\migrations\20251214100913_410975aa-a662-43bf-998a-870d610a7143.sql
+2026-06-18 14:39:55 | supabase\migrations\20251214103320_e57ecb7b-9728-489f-8ec7-17d5ca1256af.sql
+2026-06-18 14:39:55 | supabase\migrations\20251213134055_f05c6c9c-48de-4fcf-8419-3db69d672cb6.sql
+
+LARGEST FILES
+=============
+0.4 MB | package-lock.json
+0.3 MB | supabase\migrations\20251207100032_remix_migration_from_pg_dump.sql
+0.24 MB | src\integrations\supabase\types.ts
+0.2 MB | bun.lock
+0.19 MB | bun.lockb
+0.06 MB | src\pages\hrm\HRMEmployeeDetail.tsx
+0.06 MB | src\pages\admin\AdminLeads.tsx
+0.05 MB | src\pages\admin\AdminOrders.tsx
+0.05 MB | src\pages\admin\AdminUsers.tsx
+0.05 MB | src\pages\inventory\StockMovements.tsx
+0.05 MB | src\pages\admin\AdminAnalytics.tsx
+0.05 MB | src\components\chat\TeamChatDialog.tsx
+0.04 MB | src\pages\calling\CallingLeads.tsx
+0.04 MB | src\pages\admin\AdminReports.tsx
+0.04 MB | src\pages\leads\LeadsAll.tsx
+0.04 MB | src\hooks\useHRM.ts
+0.03 MB | src\hooks\useTeamChat.ts
+0.03 MB | src\pages\admin\StaffPerformance.tsx
+0.03 MB | src\pages\admin\accounting\ViewTransactions.tsx
+0.03 MB | src\pages\leads\LeadsDashboard.tsx
+0.03 MB | src\hooks\useOrders.ts
+0.03 MB | src\pages\admin\AdminSalesDashboard.tsx
+0.03 MB | src\pages\logistics\LogisticsDashboard.tsx
+0.03 MB | src\pages\hrm\HRMChat.tsx
+0.03 MB | src\pages\hrm\HRMAttendanceLeave.tsx
+0.03 MB | src\pages\logistics\LogisticsOrders.tsx
+0.03 MB | MPG-ERP-COMPLETE-SCAN.txt
+0.03 MB | src\pages\myhr\MyHRDocuments.tsx
+0.03 MB | src\pages\hrm\KnowledgeCenterCourseDetail.tsx
+0.03 MB | src\pages\admin\accounting\AccountsManagement.tsx
+0.03 MB | src\pages\admin\AdminUnifiedDashboard.tsx
+0.03 MB | src\hooks\useLeads.ts
+0.03 MB | src\pages\inventory\StockSummary.tsx
+0.03 MB | src\pages\admin\accounting\PartyStatement.tsx
+0.03 MB | src\pages\inventory\DailyPL.tsx
+0.03 MB | src\pages\logistics\LogisticsPortalOrders.tsx
+0.03 MB | src\pages\logistics\LogisticsOutsideValley.tsx
+0.03 MB | src\App.tsx
+0.03 MB | src\pages\hrm\HRMTasks.tsx
+0.03 MB | src\pages\admin\AdminDataTools.tsx
+0.03 MB | src\hooks\useTasks.ts
+0.03 MB | src\pages\admin\AdminBranches.tsx
+0.03 MB | src\pages\staff\StaffSelfService.tsx
+0.03 MB | src\pages\calling\CallingOrders.tsx
+0.03 MB | src\pages\hrm\HRMSalarySlip.tsx
+0.02 MB | src\components\layout\AppSidebar.tsx
+0.02 MB | src\pages\calling\CallingMyOrders.tsx
+0.02 MB | src\pages\calling\CallingDashboard.tsx
+0.02 MB | src\pages\followup\FollowupOrders.tsx
+0.02 MB | src\components\admin\AdminTransferLeadsModal.tsx
+0.02 MB | src\pages\myhr\MyHRAttendanceLeave.tsx
+0.02 MB | src\pages\hrm\HRMEmployees.tsx
+0.02 MB | src\hooks\useTraining.ts
+0.02 MB | src\pages\followup\FollowupDashboard.tsx
+0.02 MB | src\components\ui\sidebar.tsx
+0.02 MB | src\components\calling\EditLeadSheet.tsx
+0.02 MB | src\pages\hrm\HRMSettings.tsx
+0.02 MB | src\pages\hrm\HRMStaffDocuments.tsx
+0.02 MB | src\pages\admin\AdminAds.tsx
+0.02 MB | src\pages\leads\LeadsFollowup.tsx
+0.02 MB | src\pages\admin\OrderDetail.tsx
+0.02 MB | src\pages\hrm\HRMPayroll.tsx
+0.02 MB | public\favicon.ico
+0.02 MB | src\pages\admin\reports\DailyPerformance.tsx
+0.02 MB | src\components\hrm\BulkPerformanceReportButton.tsx
+0.02 MB | supabase\migrations\20260220113152_51b76bd3-5582-4c63-9483-b6d83563f975.sql
+0.02 MB | supabase\functions\scheduled-backup\index.ts
+0.02 MB | src\pages\hrm\HRMNotices.tsx
+0.02 MB | src\components\tasks\TaskDetailSheet.tsx
+0.02 MB | src\pages\admin\AdminProducts.tsx
+0.02 MB | src\pages\calling\CallingOrderDetail.tsx
+0.02 MB | src\pages\admin\AdminOrderDetail.tsx
+0.02 MB | src\pages\admin\AILeads.tsx
+0.02 MB | src\pages\logistics\LogisticsInsideValley.tsx
+0.02 MB | src\hooks\useAccounting.ts
+0.02 MB | src\pages\hrm\HRMAttendance.tsx
+0.02 MB | src\hooks\useStaffPerformance.ts
+0.02 MB | src\hooks\useAnalytics.ts
+0.02 MB | src\components\leads\ImportLeadsDialog.tsx
+0.02 MB | src\pages\admin\AdminCustomers.tsx
+0.02 MB | src\components\orders\ImportOrdersDialog.tsx
+0.02 MB | src\pages\admin\accounting\AuditDashboard.tsx
+0.02 MB | src\components\logistics\LogisticsRedirectModal.tsx
+0.02 MB | src\pages\admin\accounting\AccountingDashboardNew.tsx
+0.02 MB | src\pages\admin\AdminBranding.tsx
+0.02 MB | src\pages\admin\AdminNotifications.tsx
+0.02 MB | src\components\marketing\AdSpendReferenceModal.tsx
+0.02 MB | src\components\followup\FollowupOrdersTable.tsx
+0.02 MB | src\components\leads\BulkAddLeadsForm.tsx
+0.01 MB | src\components\orders\AdminEditOrderSheet.tsx
+0.01 MB | src\components\accounting\ImportTransactionsDialog.tsx
+0.01 MB | src\hooks\useSalesByDateRange.ts
+0.01 MB | src\pages\admin\AdminLogisticsSettings.tsx
+0.01 MB | src\pages\admin\AdminLogisticsDashboard.tsx
+0.01 MB | src\pages\hrm\HRMAssets.tsx
+0.01 MB | src\hooks\useDashboardStats.ts
+0.01 MB | src\hooks\useAttendance.ts
+0.01 MB | src\components\admin\AdminAddLeadDialog.tsx
+0.01 MB | src\pages\hrm\KnowledgeCenterCourses.tsx
+0.01 MB | src\pages\admin\StaffDetail.tsx
+
+SCAN SAFETY
+===========
+Application code was not executed.
+NPM, Bun, Supabase and database commands were not run.
+No source file or database file was modified.
+
+Finished: 2026-06-18 15:04:00
